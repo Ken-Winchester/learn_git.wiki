@@ -1,6 +1,6 @@
 基础：
-    1. If-else; switch-->branch
-    2. For; while loop-->Iteration
+    1. If-else; switch-->Branch 分支
+    2. For; while loop-->Iteration 迭代
     3. 递归 Recursion(Divide & Conquer; Backtrace)
 高级:
     1. 搜索 Search: 深度优先搜索 Depth first search; 广度优先搜索 Breadth first search; A*; etc
